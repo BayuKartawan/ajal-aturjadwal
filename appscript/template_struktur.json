@@ -1,0 +1,76 @@
+{
+  "Guru": [
+    {
+      "id": "g-01",
+      "nama": "Ahmad Supardi, M.Pd."
+    },
+    {
+      "id": "g-02",
+      "nama": "Siti Aminah, S.Pd."
+    },
+    {
+      "id": "g-03",
+      "nama": "Budi Raharjo, S.Kom."
+    }
+  ],
+  "Kelas": [
+    {
+      "id": "k-01",
+      "nama_kelas": "X-A",
+      "wali_kelas_id": "g-01"
+    },
+    {
+      "id": "k-02",
+      "nama_kelas": "X-B",
+      "wali_kelas_id": "g-02"
+    },
+    {
+      "id": "k-03",
+      "nama_kelas": "XI-IPA",
+      "wali_kelas_id": "g-03"
+    }
+  ],
+  "Mapel": [
+    {
+      "id": "m-01",
+      "kode": "MAT-WJB",
+      "nama": "Matematika Wajib",
+      "kelompok": "A"
+    },
+    {
+      "id": "m-02",
+      "kode": "FIS",
+      "nama": "Fisika",
+      "kelompok": "C"
+    },
+    {
+      "id": "m-03",
+      "kode": "INF",
+      "nama": "Informatika",
+      "kelompok": "C"
+    }
+  ],
+  "JTM": [
+    {
+      "id": "j-01",
+      "guru_id": "g-01",
+      "mapel_id": "m-01",
+      "kelas_id": "k-01",
+      "jam_per_minggu": 4
+    },
+    {
+      "id": "j-02",
+      "guru_id": "g-02",
+      "mapel_id": "m-01",
+      "kelas_id": "k-02",
+      "jam_per_minggu": 4
+    },
+    {
+      "id": "j-03",
+      "guru_id": "g-03",
+      "mapel_id": "m-03",
+      "kelas_id": "k-03",
+      "jam_per_minggu": 3
+    }
+  ]
+}
